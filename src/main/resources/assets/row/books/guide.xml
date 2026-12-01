@@ -1,0 +1,44 @@
+<book title="Rails of War" cover="row:guide/cover" fontSize="0.6">
+
+    <include ref="row:books/flavour.xml"/>
+
+    <chapter>
+        <page>
+            <divider/>
+            <space height="250"/>
+            <divider/>
+        </page>
+        <page>
+            <!--<space height="5%" />-->
+            <!--<divider/>-->
+            <p align="center" bold="true" scale="2.4">Rails of War</p>
+            <divider/>
+            <space height="-15"/>
+            <p align="center"><image src="row:guide/fowler-sketch" tw="650" th="650" scale="0.27"/></p>
+            <space height="-5"/>
+            <p align="center" scale="1.96" space="5">Complete Guideline</p>
+            <p align="center" underline="true" scale="0.95" space="15">with illustrations</p>
+            <p align="center" scale="1" space="15">by Elliot Iten</p>
+            <p align="center" italics="true" scale="1.1">Locoland Central Typography</p>
+        </page>
+    </chapter>
+    <chapter id="chapter2">
+        <page>
+            <page_title>Chapter 2</page_title>
+
+            <big_recipe>
+                <stack item="minecraft:iron_ingot"/>
+                <stack item="minecraft:iron_ingot"/>
+                <stack item="minecraft:iron_ingot"/>
+                <space/>
+                <stack item="minecraft:stick"/>
+                <space/>
+                <space/>
+                <stack item="minecraft:stick"/>
+                <space/>
+                <stack item="minecraft:iron_pickaxe"/>
+            </big_recipe>
+
+        </page>
+    </chapter>
+</book>

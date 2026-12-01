@@ -1,0 +1,52 @@
+{
+    "forge_marker": 1,
+    "defaults": {
+        "textures": {
+            "#None": "row:block/canister"
+        },
+        "custom":{
+            "flip-v": true
+        },
+        "model": "row:canister.obj",
+        "uvlock": true
+    },
+    "variants": {
+        "normal": [{}],
+        "inventory": [{
+            "transform": {
+                "gui": {
+                    "rotation": [{"x": 30}, {"y": -45}],
+                    "translation": [ 0, -0.1875, 0],
+                    "scale": 1
+                },
+                "ground": {
+                    "translation": [ 0, 0, 0],
+                    "scale": 1
+                },
+                "fixed": {
+                    "scale": 1
+                },
+                "thirdperson_righthand": {
+                    "rotation": [ {"x":70}, {"y":180}],
+                    "translation": [ -0.5, 0.1875, -0.4375],
+                    "scale": 1
+                },
+                "thirdperson_lefthand": {
+                    "rotation": [ {"x":70}, {"y":180}],
+                    "translation": [ 0.5, 0.1875, -0.4375],
+                    "scale": 1
+                },
+                "firstperson_righthand": {
+                    "rotation": [ {"x":30} ],
+                    "translation": [ 0.75, 0, 0],
+                    "scale": 1
+                },
+                "firstperson_lefthand": {
+                    "rotation": [ {"y":0} ],
+                    "translation": [ 0, 0, 0],
+                    "scale": 1
+                }
+            }
+        }]
+    }
+}

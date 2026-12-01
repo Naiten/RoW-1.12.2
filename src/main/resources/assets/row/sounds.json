@@ -1,0 +1,63 @@
+{
+	"turntable"      			: {"category": "master", "sounds": [{"name": "row:turntable","stream": false}]},
+
+	"brake_steam"      			: {"category": "master", "sounds": [{"name": "row:stock/loco_steam/brake_steam","stream": false}]},
+	"brake_cart"   				: {"category": "master", "sounds": [{"name": "row:stock/brake_cart","stream": false}]},
+	"coupler_break"     		: {"category": "master", "sounds": [{"name": "row:stock/coupler_break","stream": false}]},
+
+	"reverser_positional_click"	: {"category": "master", "sounds": [{"name": "row:stock/controls/reverser_positional_click","stream": false}]},
+	"regulator_positional_click": {"category": "master", "sounds": [{"name": "row:stock/controls/regulator_positional_click","stream": false}]},
+	"brake_pneumatic_apply"	    : {"category": "master", "sounds": [{"name": "row:stock/controls/brake_pneumatic_apply","stream": false}]},
+	"brake_pneumatic_release"   : {"category": "master", "sounds": [{"name": "row:stock/controls/brake_pneumatic_release","stream": false}]},
+	"locked_control"   			: {"category": "master", "sounds": [{"name": "row:stock/controls/locked_control","stream": false}]},
+	"door_open"   				: {"category": "master", "sounds": [{"name": "row:stock/controls/door_open","stream": false}]},
+	"door_close"   				: {"category": "master", "sounds": [{"name": "row:stock/controls/door_close","stream": false}]},
+
+	"stock_skirr"   			: {"category": "master", "sounds": [{"name": "row:stock/stock_skirr","stream": false}]},
+    "stock_roll"   			    : {"category": "master", "sounds": [
+			{"name": "row:stock/stock_roll_1","stream": false},
+			{"name": "row:stock/stock_roll_2","stream": false}]},
+    "wheelset_knock"   			: {"category": "master", "sounds": [
+			{"name": "row:stock/track/wheelset_knock1","stream": false},
+			{"name": "row:stock/track/wheelset_knock2","stream": false},
+			{"name": "row:stock/track/wheelset_knock3","stream": false},
+			{"name": "row:stock/track/wheelset_knock4","stream": false}]},
+
+	"track_placing"   			: {"category": "master", "sounds": [
+			{"name": "row:stock/track/track_placing1","stream": false},
+			{"name": "row:stock/track/track_placing2","stream": false}]},
+
+	"firebox_idle"				: {"category": "master", "sounds": [{"name": "row:stock/loco_steam/firebox_idle","stream": false}]},
+
+	"kof_motor_0"				: {"category": "master", "sounds": [{"name": "row:stock/kof/diesel_engine_0", "stream": false}]},
+	"kof_motor_1"				: {"category": "master", "sounds": [{"name": "row:stock/kof/diesel_engine_1", "stream": false}]},
+	"kof_motor_2"				: {"category": "master", "sounds": [{"name": "row:stock/kof/diesel_engine_2", "stream": false}]},
+	"kof_motor_3"				: {"category": "master", "sounds": [{"name": "row:stock/kof/diesel_engine_3", "stream": false}]},
+	"kof_motor_4"				: {"category": "master", "sounds": [{"name": "row:stock/kof/diesel_engine_4", "stream": false}]},
+	"kof_motor_5"				: {"category": "master", "sounds": [{"name": "row:stock/kof/diesel_engine_5", "stream": false}]},
+
+	"minelock_motor"			: {"category": "master", "sounds": [{"name": "row:stock/minelock_motor", "stream": false}]},
+
+	"shay_piston"				: {"category": "master", "sounds": [
+		{"name": "row:stock/shay/piston_1","stream": false},
+		{"name": "row:stock/shay/piston_2","stream": false}]
+	},
+	"shay_loop_030"				: {"category": "master", "sounds": [{"name": "row:stock/shay/shay_loop_030", "stream": false}]},
+	"shay_loop_035"				: {"category": "master", "sounds": [{"name": "row:stock/shay/shay_loop_035", "stream": false}]},
+	"shay_loop_040"				: {"category": "master", "sounds": [{"name": "row:stock/shay/shay_loop_040", "stream": false}]},
+	"shay_loop_050"				: {"category": "master", "sounds": [{"name": "row:stock/shay/shay_loop_050", "stream": false}]},
+	"shay_loop_060"				: {"category": "master", "sounds": [{"name": "row:stock/shay/shay_loop_060", "stream": false}]},
+	"shay_loop_075"				: {"category": "master", "sounds": [{"name": "row:stock/shay/shay_loop_075", "stream": false}]},
+	"shay_loop_090"				: {"category": "master", "sounds": [{"name": "row:stock/shay/shay_loop_090", "stream": false}]},
+	"shay_loop_105"				: {"category": "master", "sounds": [{"name": "row:stock/shay/shay_loop_105", "stream": false}]},
+	"shay_loop_125"				: {"category": "master", "sounds": [{"name": "row:stock/shay/shay_loop_125", "stream": false}]},
+	"shay_loop_150"				: {"category": "master", "sounds": [{"name": "row:stock/shay/shay_loop_150", "stream": false}]},
+	"shay_loop_175"				: {"category": "master", "sounds": [{"name": "row:stock/shay/shay_loop_175", "stream": false}]},
+	"shay_loop_105b"			: {"category": "master", "sounds": [{"name": "row:stock/shay/shay_loop_105b", "stream": false}]},
+	"shay_loop_125b"			: {"category": "master", "sounds": [{"name": "row:stock/shay/shay_loop_125b", "stream": false}]},
+	"shay_loop_150b"			: {"category": "master", "sounds": [{"name": "row:stock/shay/shay_loop_150b", "stream": false}]},
+	"shay_loop_175b"			: {"category": "master", "sounds": [{"name": "row:stock/shay/shay_loop_175b", "stream": false}]},
+	"shay_loop_200b"			: {"category": "master", "sounds": [{"name": "row:stock/shay/shay_loop_200b", "stream": false}]},
+	"shay_loop_250b"			: {"category": "master", "sounds": [{"name": "row:stock/shay/shay_loop_250b", "stream": false}]},
+	"shay_loop_300b"			: {"category": "master", "sounds": [{"name": "row:stock/shay/shay_loop_300b", "stream": false}]}
+}

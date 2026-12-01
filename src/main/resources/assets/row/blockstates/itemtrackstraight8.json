@@ -1,0 +1,49 @@
+{
+    "forge_marker": 1,
+    "defaults": {
+        "textures": {
+            "#None": "row:block/blockTrack750mm"
+        },
+        "model": "row:750-marker.obj",
+        "uvlock": true
+    },
+    "variants": {
+        "normal": [{}],
+        "inventory": [{
+            "transform": {
+                "gui": {
+                    "rotation": [{"x": 30}, {"y": -45}],
+                    "translation": [ 0, -0.1875, 0],
+                    "scale": 1
+                },
+                "ground": {
+                    "translation": [ 0, 0, 0],
+                    "scale": 1
+                },
+                "fixed": {
+                    "scale": 1
+                },
+                "thirdperson_righthand": {
+                    "rotation": [ {"x":90}, {"y":0}],
+                    "translation": [ 0.5, 7, 0.375],
+                    "scale": 1
+                },
+                "thirdperson_lefthand": {
+                    "rotation": [ {"x":0}, {"y":0}],
+                    "translation": [ 0, 0, 0],
+                    "scale": 1
+                },
+                "firstperson_righthand": {
+                    "rotation": [ {"x":30} ],
+                    "translation": [ 0.75, 0, 0],
+                    "scale": 1
+                },
+                "firstperson_lefthand": {
+                    "rotation": [ {"y":0} ],
+                    "translation": [ 0, 0, 0],
+                    "scale": 1
+                }
+            }
+        }]
+    }
+}
